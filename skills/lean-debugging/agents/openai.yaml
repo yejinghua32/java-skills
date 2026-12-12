@@ -1,4 +1,4 @@
 interface:
-  display_name: "精简调试"
-  short_description: "以最小复现和可证伪假设定位根因并保留有效回归证据"
-  default_prompt: "使用 $lean-debugging 从原始症状和证据定位根因，完成聚焦修复与回归验证。"
+  display_name: "故障定位与修复"
+  short_description: "从复现证据定位首个错误边界，仅在要求修复时修改并验证回归"
+  default_prompt: "用 $lean-debugging 定位异常原因，列出证据和未确认项；若要求修复，再验证原始场景与相邻路径。"

@@ -1,4 +1,4 @@
 interface:
-  display_name: "风险测试"
-  short_description: "按变更风险选择能证伪错误实现的最小充分验证证据"
-  default_prompt: "使用 $risk-based-testing 选择最小充分验证，覆盖改变的契约和最高风险失败路径。"
+  display_name: "风险分级验证"
+  short_description: "按改动风险选择能发现错误的验证方法，核实目标用例是否实际执行"
+  default_prompt: "用 $risk-based-testing 为当前改动选择验证范围，区分已验证的行为和仍缺少的证据。"

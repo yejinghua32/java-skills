@@ -1,4 +1,4 @@
 interface:
-  display_name: "精简交付"
-  short_description: "核对范围、行为、差异和验证后输出真实可审计交付结论"
-  default_prompt: "使用 $lean-delivery 核对完成标准、最终差异、验证证据和剩余风险后交付。"
+  display_name: "交付核对"
+  short_description: "对照验收条件核对最终差异、有效验证和未解决风险，给出交付结论"
+  default_prompt: "用 $lean-delivery 对照最终验收条件说明完成内容、文件位置、验证结果和限制。"

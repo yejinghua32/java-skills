@@ -1,0 +1,4 @@
+interface:
+  display_name: "制品与运行证据分析"
+  short_description: "用 REA 分析指定制品、比较版本或核实运行行为，区分事实与推断"
+  default_prompt: "用 $reverse-engineer-anything 分析指定制品或记录，给出可追溯的证据和未确认项。"
